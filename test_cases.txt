@@ -1,0 +1,3 @@
+Пациент: Иванов Артем Сергеевич, дата рождения 14.05.2022, адрес: г. Пенза, ул. Московская, д. 12. Жалобы на частые фебрильные судороги, выраженную задержку речевого развития и мышечную гипотонию. При осмотре микроцефалия не выявлена, пороков сердца нет.
+患者女性，3岁。主要症状为发育迟缓、共济失调、刻板手部动作以及癫痫发作。无先天性心脏病。
+A 4-year-old male presents with generalized tonic-clonic seizures, global developmental delay, ataxia, and hypotonia. Brain MRI is normal; microcephaly is absent.
