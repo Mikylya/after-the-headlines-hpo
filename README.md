@@ -15,7 +15,7 @@ The problem is that almost all phenotyping tools only work in English. If a pati
 Before writing code, I checked what already exists:
 * **Doc2Hpo** (Columbia University) only accepts English text.
   ![Doc2Hpo English Only](doc2hpo_english_only.jpg)
-* **ClinPhen** has not been updated since 2019 and only supports English via command line.
+* **ClinPhen** has not been updated since 2025 and only supports English via command line.
   ![ClinPhen Abandoned](clinphen_abandoned.jpg)
 * **PhenoSeq** does not handle negations (`excluded: true`) or hide personal info locally.
   ![PhenoSeq Limitations](phenoseq_limitations.jpg)
